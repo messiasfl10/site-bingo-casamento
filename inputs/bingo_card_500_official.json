@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "gerado_em": "2026-11-24T18:38:04-03:00",
+  "gerado_em": "2026-12-29T15:44:32-03:00",
   "modelo": {
     "cartelas_por_pagina": 4,
     "arquivo_base": "modelo_cartela_bingo.png"
@@ -32,11 +32,11 @@
     "centro_livre": true
   },
   "premios": {
-    "B": "Cesta de Chocolates",
-    "I": "Kit Hinodê",
-    "N": "Cesta de Salgados",
-    "G": "PIX de R$ 100,00",
-    "O": "Kit LuxDreams",
+    "B": "Kit Hinodê",
+    "I": "Camiseta Fractio",
+    "N": "Cesta Chocolates/Salgados",
+    "G": "Kit Lux Dreams",
+    "O": "PIX de R$ 100,00",
     "Cartela Cheia": "Projetor Portátil"
   },
   "paginas": [
@@ -40794,7 +40794,7 @@
     }
   ],
   "arquivos": {
-    "pdf": "saida\\cartelas.pdf",
-    "json": "saida\\cartelas.json"
+    "pdf": "saida\\cartelas3.pdf",
+    "json": "saida\\cartelas3.json"
   }
 }
